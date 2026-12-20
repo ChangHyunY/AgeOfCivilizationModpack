@@ -4,5 +4,12 @@
     "loader": "forge",
     "loaderVersion": "47.4.0",
     "javaVersion": "17",
-    "files": []
+    "files": [
+        {
+            "name": "launcher-test.txt",
+            "path": "test/launcher-test.txt",
+            "url": "https://raw.githubusercontent.com/ChangHyunY/AgeOfCivilizationModpack/main/test/launcher-test.txt",
+            "sha256": "a981fc6a13ba7eeae8f6dd72b6bbbfedac9719afa72a55b4350bc6c34cd82412"
+        }
+    ]
 }
